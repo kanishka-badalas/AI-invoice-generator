@@ -1,0 +1,17 @@
+ai-invoice-generator/
+├── README.md
+├── render.yaml
+├── backend/
+│   ├── package.json
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── database.js
+│   └── server.js
+└── frontend/
+    ├── package.json
+    ├── public/
+    │   └── index.html
+    └── src/
+        ├── index.js
+        ├── App.js
+        └── styles.css
